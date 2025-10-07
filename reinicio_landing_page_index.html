@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Reinicio — medicina ancestral y acompañamiento para tu bienestar. Temazcal, ceremonias, integración y talleres." />
+  <title>Reinicio — Medicina Ancestral</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#FCFAF6; /* crema claro */
+      --accent:#7A5A34; /* marrón */
+      --accent-2:#2E6F4A; /* verde profundo */
+      --muted:#6B6B6B;
+      --card:#FFFFFF;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Arial;background:linear-gradient(180deg,#FCFAF6 0%, #F1EFEA 100%);color:#222}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:white;font-family:Playfair Display;font-weight:700;font-size:18px}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .btn-cta{background:var(--accent-2);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+    .hero h1{font-family:Playfair Display;font-size:44px;margin:0 0 12px;color:var(--accent)}
+    .hero p.lead{margin:0 0 18px;color:var(--muted);line-height:1.5}
+    .cards{display:flex;gap:12px;margin-top:18px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(38,38,38,0.06);flex:1}
+    .hero-visual{background:linear-gradient(135deg, rgba(46,111,74,0.12), rgba(122,90,52,0.08));border-radius:18px;padding:20px;display:grid;place-items:center}
+    .hero-visual svg{width:100%;height:100%;max-height:360px}
+
+    /* Sections */
+    section{padding:44px 0;border-top:1px solid rgba(0,0,0,0.03)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:linear-gradient(180deg,var(--glass),transparent);padding:18px;border-radius:12px}
+    .service h3{margin:0 0 8px;color:var(--accent-2)}
+    .muted{color:var(--muted)}
+
+    /* Testimonials */
+    .testimonial{background:linear-gradient(180deg,#fff, #FCFAF6);padding:18px;border-radius:12px;box-shadow:0 6px 12px rgba(30,30,30,0.04)}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);font-size:14px}
+    button{background:var(--accent);color:white;padding:12px;border-radius:10px;border:0;font-weight:600}
+
+    footer{padding:28px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">R</div>
+        <div>
+          <div style="font-weight:700;">Reinicio</div>
+          <div class="muted" style="font-size:13px">Medicina ancestral · Bienestar</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn-cta" href="https://wa.me/521XXXXXXXXXXX">Agenda</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Reconéctate. Sana. Reinícialo todo.</h1>
+          <p class="lead">En <strong>Reinicio</strong> acompañamos tu proceso con prácticas de medicina ancestral y técnicas integrativas para cultivar equilibrio, claridad y fuerza vital. Ceremonias guiadas, temazcal y acompañamiento posceremonia.</p>
+
+          <div class="cards">
+            <div class="card">
+              <strong>Sesiones personalizadas</strong>
+              <div class="muted" style="font-size:13px">Acompañamiento individual y en grupos pequeños.</div>
+            </div>
+            <div class="card">
+              <strong>Integración segura</strong>
+              <div class="muted" style="font-size:13px">Seguimiento terapéutico después de cada ceremonia.</div>
+            </div>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:10px">
+            <a class="btn-cta" href="https://wa.me/521XXXXXXXXXXX">Reservar ahora</a>
+            <a href="#sobre" style="padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(0,0,0,0.06);text-decoration:none;color:var(--accent);font-weight:600">Conócenos</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <!-- ilustración simple en SVG, reemplaza por imagen si lo deseas -->
+          <svg viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ilustración naturaleza espiritual">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#7A5A34" stop-opacity="0.08"/>
+                <stop offset="1" stop-color="#2E6F4A" stop-opacity="0.06"/>
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" rx="18" fill="url(#g1)"/>
+            <g transform="translate(30,30)" fill="none" stroke="#556B4B" stroke-width="3">
+              <path d="M20 260 C 80 200, 140 200, 200 260" stroke-linecap="round"/>
+              <path d="M260 220 C 320 160, 380 160, 440 220" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(60,40)">
+              <circle cx="260" cy="140" r="56" fill="#FFF8E8" stroke="#DDBA83" />
+              <path d="M240 110 C 250 90, 310 90, 320 110" fill="none" stroke="#C4873D" stroke-width="3"/>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section id="servicios">
+        <div class="container">
+          <h2 style="font-family:Playfair Display;margin:0 0 16px;color:var(--accent)">Nuestros servicios</h2>
+          <div class="grid-3">
+            <div class="service">
+              <h3>Temazcal</h3>
+              <p class="muted">Ritual tradicional para purificación física y emocional. Sesiones dirigidas por guía experimentado.</p>
+            </div>
+            <div class="service">
+              <h3>Ceremonias rituales</h3>
+              <p class="muted">Ceremonias grupales con medicina ancestral, siempre con protocolos de seguridad y preparación.</p>
+            </div>
+            <div class="service">
+              <h3>Integración y terapia</h3>
+              <p class="muted">Acompañamiento psicológico y talleres de integración para procesar experiencias profundas.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre">
+        <div class="container">
+          <h2 style="font-family:Playfair Display;margin:0 0 12px;color:var(--accent)">Sobre Reinicio</h2>
+          <p class="muted" style="max-width:780px">Reinicio nació para ofrecer un espacio seguro donde la sabiduría ancestral se encuentra con prácticas contemporáneas de cuidado. Nuestro equipo está formado por facilitadores con experiencia en rituales tradicionales, terapeutas y personal de apoyo comprometido con la ética, la seguridad y el respeto cultural.</p>
+
+          <div style="margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div class="testimonial">
+              <strong>Ética y seguridad</strong>
+              <div class="muted">Protocolo de preparación, consentimiento informado y seguimiento posceremonia.</div>
+            </div>
+            <div class="testimonial">
+              <strong>Conexión con la naturaleza</strong>
+              <div class="muted">Lugares naturales, alimentos limpios y prácticas que respetan los ciclos.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonios">
+        <div class="container">
+          <h2 style="font-family:Playfair Display;margin:0 0 12px;color:var(--accent)">Testimonios</h2>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div class="testimonial">
+              "La ceremonia me ayudó a soltar mucho dolor antiguo y volver a conectar con mis raíces." — <em>María, CDMX</em>
+            </div>
+            <div class="testimonial">
+              "Acompañamiento respetuoso y profesional. Me sentí segura en todo momento." — <em>Carlos, Guadalajara</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <div class="container">
+          <h2 style="font-family:Playfair Display;margin:0 0 12px;color:var(--accent)">Contacto</h2>
+          <div class="contact-grid">
+            <div>
+              <p class="muted">Reserva, dudas o consultas — escríbenos y te responderemos pronto.</p>
+              <ul style="list-style:none;padding:0;margin:12px 0;color:var(--muted)">
+                <li><strong>WhatsApp:</strong> <a href="https://wa.me/521XXXXXXXXXXX">+52 X XXXX XXXX</a></li>
+                <li><strong>Correo:</strong> <a href="mailto:contacto@reinicio.com">contacto@reinicio.com</a></li>
+                <li><strong>Ubicación:</strong> Ciudad de México (zona / dirección a confirmar)</li>
+              </ul>
+              <p class="muted" style="font-size:13px">Si vas a ofrecer medicina con plantas enteógenas: asegúrate de contar con permisos locales, protocolos médicos y consentimiento informado. En Reinicio priorizamos la seguridad y la ética.</p>
+            </div>
+            <div>
+              <form action="mailto:contacto@reinicio.com" method="post" enctype="text/plain">
+                <input type="text" name="Nombre" placeholder="Tu nombre" required>
+                <input type="email" name="Email" placeholder="Tu correo" required>
+                <input type="tel" name="Telefono" placeholder="Teléfono / WhatsApp">
+                <textarea name="Mensaje" rows="5" placeholder="¿En qué te gustaría recibir ayuda?" required></textarea>
+                <button type="submit">Enviar consulta</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>
+        © <strong>Reinicio</strong> — Medicina ancestral · Todos los derechos reservados
+      </div>
+      <div class="muted">Diseño ligero • Listo para subir</div>
+    </footer>
+  </div>
+
+  <script>
+    // Pequeña mejora UX: abre WhatsApp en nueva pestaña
+    document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=>a.setAttribute('target','_blank'));
+  </script>
+</body>
+</html>
